@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.morning-radio.generate</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/liulaoshi/.openclaw/workspace-feishu-corali/generate_daily_script.sh</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>20</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>/tmp/morning-radio-generate.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/morning-radio-generate.err</string>
+</dict>
